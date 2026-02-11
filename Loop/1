@@ -1,0 +1,38 @@
+#include<stdio.h>
+//Գրել ծրագիր, որը կպարզի մուտքագրված տառը ձայնավոր է, թե բաղաձայն, ապա համապատասխան հաղորդագրություն կտպի էկրանին։ (խնդիրը լուծել switch/case֊երով)։
+int main(){
+
+char letter;
+
+printf("Print a letter\n");
+scanf("%c", &letter);
+
+if(letter == 'a' && letter == 'z' && letter == 'A' && letter == 'Z'){
+printf("%c", letter);
+}
+switch(letter){
+case 'a':
+printf("Letter is vowel\n");
+break;
+
+case 'e':
+printf("Letter is vowel\n");
+break;
+
+case 'i':
+printf("Letter is vowel\n");
+break;
+
+case 'u':
+printf("Letter is vowel\n");
+break;
+
+case 'o':
+printf("letter is vowel\n";
+break;
+
+default:
+printf("letter is consonant\n");
+
+}
+}
